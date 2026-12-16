@@ -1,0 +1,63 @@
+/* Estilos generales de la página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Encabezado superior */
+header {
+  background-color: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Contenedor principal */
+main {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Tarjetas de contenido */
+.tarjeta {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Botón interactivo */
+.boton {
+  display: inline-block;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.boton:hover {
+  background-color: #1d4ed8;
+}
+
+/* Pie de página */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666666;
+  font-size: 14px;
+}
+.foto-perfil{
+max-width: 100%;
+height: auto;
+border-radius: 8px;
+margin-bottom: 15px;
+display: block;
+}
